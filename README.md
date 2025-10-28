@@ -1,4 +1,4 @@
-85% of storage used … If you run out of space, you can't save to Drive, back up Google Photos, or use Gmail. Get 100 GB of storage for $1.99 $0 for 1 month.
+
 <!DOCTYPE html>
 <html>
 <head>
